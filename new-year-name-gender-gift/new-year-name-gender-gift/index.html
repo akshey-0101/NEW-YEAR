@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="A little New Year surprise, made just for you.">
+  <title>Your New Year Surprise ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topline"><span class="tiny-mark">✦ A LITTLE SURPRISE ✦</span><span class="year">2027</span></header>
+
+    <section class="intro" id="intro">
+      <div class="eyebrow">A new year. A new memory.</div>
+      <h1>Something special<br><em>is waiting for you.</em></h1>
+      <p class="intro-copy">Before opening your gift, tell us a little about yourself.</p>
+      <form class="guest-form" id="guestForm">
+        <label for="guestName">Your name</label>
+        <input id="guestName" name="name" type="text" maxlength="35" placeholder="Enter your name" autocomplete="given-name" required>
+        <label>Choose your gender</label>
+        <div class="gender-options">
+          <label class="gender-option"><input type="radio" name="gender" value="male" required><span>♂ Male</span></label>
+          <label class="gender-option"><input type="radio" name="gender" value="female" required><span>♀ Female</span></label>
+        </div>
+        <button class="submit-button" type="submit">CONTINUE TO YOUR GIFT <span>→</span></button>
+      </form>
+      <p class="tap-hint">Your answers are used only to choose the surprise shown on this page.</p>
+    </section>
+
+    <section class="surprise hidden" id="surprise" aria-live="polite">
+      <div class="eyebrow">A LITTLE SURPRISE FOR <span id="nameLabel"></span></div>
+      <h2 id="greeting">Happy New Year!</h2>
+      <p class="message" id="message"></p>
+      <div class="media-card">
+        <div class="media-stage" id="mediaStage"></div>
+        <div class="media-caption" id="mediaCaption"></div>
+      </div>
+      <div class="controls">
+        <button class="control primary" id="playPause" type="button">▶ Play music</button>
+        <button class="control" id="nextMedia" type="button">Next memory →</button>
+      </div>
+      <p class="closing-note">Enjoy the music and stay for a little while. Close this browser tab whenever you're ready to end the surprise.</p>
+      <button class="back-button" id="startOver" type="button">← Start over</button>
+      <div class="final-wish">May your year be full of good people, brave beginnings &amp; happy moments. <span>✦</span></div>
+    </section>
+    <footer>MADE WITH A LITTLE EXTRA CARE <span>♥</span></footer>
+  </main>
+  <audio id="backgroundMusic" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
